@@ -1,4 +1,4 @@
 # a-flask-tutorial
-A tutorial on how to make websites with Flask
+A Flask Tutorial
 
 Website content is copyrighted under me, OddRomanCC
