@@ -19,9 +19,9 @@ app = Flask(__name__)
 app.config['SECRET_KEY'] = 'key'
 ```
 
-Don't worry about the value of the secret key for now, but later when you deploy you should change to something more secure.
+Change the value of the secret key to something more secure when you actually deploy.
 
-Think of a URL for the page you're creating. I'll use `home` as an example.
+Think of a URL for the page you're creating. I'll use `home`.
 Here is how you create a page with this URL, `https://yourdomain.com/home`:
 ```
 @app.route('/home')
@@ -29,9 +29,9 @@ def onhome():
     return render_template(forhome.html)
 ```
 
-Basically, it's page URL excluding domain name, then function that does whatever and in this case finally returns a template (displays an .html file).
+That's page URL excluding domain name, then function that does whatever and in this case finally returns a template (displays an .html file).
 
-So far this is what we have in the `main.py` file:
+This is `main.py` so far:
 ```
 from flask import Flask, render_template
 
@@ -45,7 +45,7 @@ def onhome():
 
 ## HTML
 
-That is all the Python code you need for the app to run, but we still need to create the HTML files and place them in the `templates/` folder.
+That's enough Python. Let's create the `.html` files in the `templates/` folder.
 
 HTML can feel redundant which is why we're creating two HTML files. One is going to be the base titled `base.html`, and the other, titled `forhome.html`, is going to display content specific to the `/home` page.
 
